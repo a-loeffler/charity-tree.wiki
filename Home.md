@@ -1,4 +1,4 @@
-Welcome to the kickstarter-clone wiki!
+# Welcome to the kickstarter-clone wiki!
 
 * [Database Schema](https://github.com/a-loeffler/kickstarter-clone/wiki/Database-Schema)
 * [MVP Features](https://github.com/a-loeffler/kickstarter-clone/wiki/MVP-Features)
