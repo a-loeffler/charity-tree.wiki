@@ -1,0 +1,1 @@
+![](https://github.com/a-loeffler/kickstarter-clone/blob/main/planning/charity-tree-mockup.png)
